@@ -1,0 +1,680 @@
+<!doctype html>
+<html lang="en" class="js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Meta Ads for HVAC Companies · HVAC Leads</title>
+<meta name="description" content="Exclusive AC, furnace and heat pump leads from Facebook and Instagram, sent straight to your phone. Meta ads management from $747 a month.">
+<meta property="og:title" content="Meta Ads for HVAC Companies · HVAC Leads">
+<meta property="og:description" content="Exclusive AC, furnace and heat pump leads from Facebook and Instagram, sent straight to your phone. Meta ads management from $747 a month.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="../assets/arthur.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700&family=Manrope:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: hero splits copy and the form; everything below exists to push the reader back to that form. Dark, single theme, one cyan-to-mint signal color. */
+:root {
+  --bg: #06080e;
+  --bg-2: #0b0f19;
+  --bg-3: #10162a;
+  --fg: #eef2ff;
+  --muted: #8d97b4;
+  --line: rgba(142, 160, 220, 0.14);
+  --line-strong: rgba(142, 160, 220, 0.30);
+  --accent: #3fe0ff;
+  --accent-2: #7bffc9;
+  --accent-ink: #04121a;
+  --danger: #ff7a7a;
+  --font-display: "Sora", "Manrope", -apple-system, "Segoe UI", sans-serif;
+  --font-body: "Manrope", -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  --max: 1160px;
+  --radius: 16px;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+body {
+  margin: 0; background: var(--bg); color: var(--fg);
+  font-family: var(--font-body); font-size: 16px; line-height: 1.55;
+  -webkit-font-smoothing: antialiased; overflow-x: hidden;
+}
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 30; background: var(--bg); }
+a { color: inherit; text-decoration: none; }
+img { max-width: 100%; display: block; }
+h1, h2, h3 { margin: 0; font-family: var(--font-display); font-weight: 600; letter-spacing: -0.025em; text-wrap: balance; }
+p { margin: 0; }
+button { font: inherit; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 6px; }
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation-duration: 0.001ms !important; animation-iteration-count: 1 !important; transition-duration: 0.001ms !important; }
+}
+
+.wrap {
+  max-width: var(--max); margin: 0 auto;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+}
+@media (min-width: 760px) { .wrap { padding-left: max(32px, env(safe-area-inset-left, 0px)); padding-right: max(32px, env(safe-area-inset-right, 0px)); } }
+
+.mono { font-family: var(--font-mono); font-size: 11.5px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+.num { font-family: var(--font-display); font-variant-numeric: tabular-nums; letter-spacing: -0.04em; font-weight: 700; }
+.grad { background: linear-gradient(92deg, var(--accent), var(--accent-2)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+
+/* animated background */
+#bg { position: fixed; inset: 0; width: 100%; height: 100%; z-index: 0; pointer-events: none; opacity: 0.9; }
+.glow { position: fixed; z-index: 0; pointer-events: none; border-radius: 50%; filter: blur(90px); opacity: 0.35; }
+.glow.a { width: 560px; height: 560px; left: -160px; top: -120px; background: radial-gradient(circle, rgba(63,224,255,0.55), transparent 65%); animation: drift 16s ease-in-out infinite alternate; }
+.glow.b { width: 520px; height: 520px; right: -180px; top: 30vh; background: radial-gradient(circle, rgba(123,255,201,0.40), transparent 65%); animation: drift 20s ease-in-out infinite alternate-reverse; }
+@keyframes drift { from { transform: translate(0, 0) scale(1); } to { transform: translate(60px, 50px) scale(1.12); } }
+main, header, footer, .ticker { position: relative; z-index: 1; }
+
+/* reveal on scroll: hidden only when JS is present, forced visible after a timeout */
+html.js .reveal { opacity: 0; transform: translateY(22px); transition: opacity .7s cubic-bezier(.2,.7,.2,1), transform .7s cubic-bezier(.2,.7,.2,1); }
+html.js .reveal.in { opacity: 1; transform: none; }
+html.js .reveal[data-delay="1"] { transition-delay: .08s; }
+html.js .reveal[data-delay="2"] { transition-delay: .16s; }
+html.js .reveal[data-delay="3"] { transition-delay: .24s; }
+
+/* header */
+.header { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 20; background: rgba(6, 8, 14, 0.72); -webkit-backdrop-filter: blur(16px); backdrop-filter: blur(16px); border-bottom: 1px solid var(--line); }
+.header .wrap { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding-block: 12px; }
+.logo { display: flex; align-items: center; gap: 10px; font-family: var(--font-display); font-weight: 600; letter-spacing: -0.01em; white-space: nowrap; }
+.logo .dot { width: 9px; height: 9px; border-radius: 50%; background: linear-gradient(135deg, var(--accent), var(--accent-2)); box-shadow: 0 0 14px rgba(63,224,255,0.8); animation: pulse 2.2s ease-in-out infinite; }
+@keyframes pulse { 0%, 100% { transform: scale(1); opacity: 1; } 50% { transform: scale(0.75); opacity: 0.6; } }
+.header-right { display: flex; align-items: center; gap: 8px; }
+.lang { background: transparent; border: 1px solid var(--line); color: var(--muted); font-family: var(--font-mono); font-size: 11px; letter-spacing: 0.08em; padding: 8px 11px; border-radius: 999px; cursor: pointer; transition: color .2s, border-color .2s; }
+.lang:hover { color: var(--fg); border-color: var(--line-strong); }
+
+/* the button */
+.btn {
+  position: relative; display: inline-flex; align-items: center; justify-content: center; gap: 10px; overflow: hidden;
+  background: linear-gradient(92deg, var(--accent), var(--accent-2)); color: var(--accent-ink);
+  font-family: var(--font-display); font-weight: 600; font-size: 15px; letter-spacing: -0.01em;
+  padding: 15px 24px; border-radius: 12px; border: 0; cursor: pointer; white-space: nowrap;
+  box-shadow: 0 10px 30px -10px rgba(63,224,255,0.55); transition: transform .2s, box-shadow .2s, filter .2s;
+}
+.btn::after { content: ""; position: absolute; top: -40%; bottom: -40%; width: 36px; left: -60px; background: rgba(255,255,255,0.55); transform: skewX(-24deg); filter: blur(2px); animation: shine 3.4s ease-in-out infinite; }
+@keyframes shine { 0%, 55% { left: -60px; } 100% { left: 120%; } }
+.btn:hover { transform: translateY(-2px); box-shadow: 0 16px 36px -10px rgba(63,224,255,0.7); filter: saturate(1.1); }
+.btn:active { transform: translateY(0); }
+.btn svg { width: 16px; height: 16px; flex: none; }
+.btn.sm { padding: 10px 16px; font-size: 13.5px; border-radius: 10px; }
+.btn.ghost { background: transparent; color: var(--fg); border: 1px solid var(--line-strong); box-shadow: none; }
+.btn.ghost::after { display: none; }
+.btn.ghost:hover { border-color: var(--accent); box-shadow: none; }
+.btn[disabled] { opacity: .6; cursor: progress; transform: none; }
+
+/* hero */
+.hero { padding-block: clamp(40px, 7vw, 88px) clamp(32px, 5vw, 64px); }
+.hero-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 36px; align-items: start; }
+@media (min-width: 960px) { .hero-grid { grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr); gap: 56px; align-items: center; } }
+.pill { display: inline-flex; align-items: center; gap: 10px; border: 1px solid var(--line-strong); border-radius: 999px; padding: 7px 12px 7px 8px; font-family: var(--font-mono); font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); background: rgba(16,22,42,0.6); }
+.pill .live { width: 8px; height: 8px; border-radius: 50%; background: var(--accent-2); box-shadow: 0 0 0 0 rgba(123,255,201,0.6); animation: ring 1.8s ease-out infinite; }
+@keyframes ring { 0% { box-shadow: 0 0 0 0 rgba(123,255,201,0.6); } 100% { box-shadow: 0 0 0 10px rgba(123,255,201,0); } }
+.hero h1 { font-size: clamp(36px, 5.4vw, 64px); line-height: 1.04; margin: 22px 0 20px; max-width: 15ch; font-weight: 700; }
+.hero .lede { color: var(--muted); font-size: clamp(16px, 1.4vw, 18px); line-height: 1.6; max-width: 54ch; }
+.hero .lede strong { color: var(--fg); font-weight: 600; }
+.checks { list-style: none; margin: 26px 0 0; padding: 0; display: grid; gap: 10px; }
+.checks li { display: flex; gap: 12px; align-items: flex-start; color: var(--fg); font-size: 15px; font-weight: 500; }
+.checks svg { flex: none; width: 20px; height: 20px; margin-top: 1px; color: var(--accent-2); }
+.hero-cta { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin-top: 28px; }
+.hero-cta .hint { color: var(--muted); font-size: 13px; }
+@media (min-width: 960px) { .hero-cta { display: none; } }
+.social { display: flex; align-items: center; gap: 14px; margin-top: 30px; color: var(--muted); font-size: 13.5px; }
+.social .face { width: 44px; height: 44px; border-radius: 50%; object-fit: cover; border: 2px solid var(--bg-3); box-shadow: 0 0 0 1px var(--line-strong); }
+.social b { color: var(--fg); font-weight: 600; }
+
+/* form card */
+.card {
+  position: relative; border-radius: var(--radius); padding: 1px; background: linear-gradient(140deg, rgba(63,224,255,0.55), rgba(123,255,201,0.15) 40%, rgba(142,160,220,0.15) 70%, rgba(63,224,255,0.45));
+  background-size: 300% 300%; animation: border-flow 9s ease infinite; box-shadow: 0 30px 80px -30px rgba(0,0,0,0.8), 0 0 0 1px rgba(0,0,0,0.3);
+}
+@keyframes border-flow { 0%, 100% { background-position: 0% 50%; } 50% { background-position: 100% 50%; } }
+.card-inner { background: linear-gradient(180deg, rgba(16,22,42,0.98), rgba(11,15,25,0.98)); border-radius: calc(var(--radius) - 1px); padding: clamp(20px, 3vw, 30px); }
+.card-head { display: flex; justify-content: space-between; gap: 12px; align-items: flex-start; }
+.card-head h2 { font-size: 21px; letter-spacing: -0.02em; }
+.card-head p { color: var(--muted); font-size: 13.5px; margin-top: 6px; }
+.steps { display: flex; align-items: center; gap: 8px; margin: 20px 0 22px; }
+.steps .bar { flex: 1; height: 3px; border-radius: 3px; background: var(--line); overflow: hidden; position: relative; }
+.steps .bar::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, var(--accent), var(--accent-2)); transform: scaleX(0); transform-origin: left; transition: transform .5s cubic-bezier(.2,.7,.2,1); }
+.steps .bar.on::after { transform: scaleX(1); }
+.steps .lbl { font-family: var(--font-mono); font-size: 11px; letter-spacing: 0.08em; color: var(--muted); text-transform: uppercase; }
+.step { display: none; }
+.step.active { display: block; animation: step-in .45s cubic-bezier(.2,.7,.2,1); }
+@keyframes step-in { from { opacity: 0; transform: translateX(18px); } to { opacity: 1; transform: none; } }
+.field { display: grid; gap: 8px; margin-bottom: 16px; }
+.field label, .field .q { font-size: 13.5px; font-weight: 600; color: var(--fg); }
+.input {
+  width: 100%; background: rgba(6,8,14,0.6); border: 1px solid var(--line-strong); color: var(--fg); border-radius: 10px;
+  padding: 13px 14px; font: inherit; font-size: 15px; transition: border-color .2s, box-shadow .2s;
+}
+.input::placeholder { color: rgba(141,151,180,0.7); }
+.input:focus { outline: none; border-color: var(--accent); box-shadow: 0 0 0 3px rgba(63,224,255,0.18); }
+.input[aria-invalid="true"] { border-color: var(--danger); }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.chip { background: rgba(6,8,14,0.5); border: 1px solid var(--line-strong); color: var(--fg); border-radius: 999px; padding: 9px 14px; font-size: 13.5px; font-weight: 500; cursor: pointer; transition: border-color .2s, background .2s, transform .15s; }
+.chip:hover { border-color: var(--accent); transform: translateY(-1px); }
+.chip[aria-pressed="true"] { background: linear-gradient(92deg, rgba(63,224,255,0.18), rgba(123,255,201,0.18)); border-color: var(--accent); color: #fff; }
+.err { color: var(--danger); font-size: 12.5px; min-height: 16px; }
+.actions { display: flex; gap: 10px; align-items: center; justify-content: space-between; margin-top: 6px; }
+.back { background: none; border: 0; color: var(--muted); cursor: pointer; padding: 10px 6px; font-weight: 600; font-size: 14px; }
+.back:hover { color: var(--fg); }
+.actions .btn { flex: 1; }
+.fine { color: var(--muted); font-size: 12px; margin-top: 14px; text-align: center; line-height: 1.5; }
+.fine a { color: var(--fg); text-decoration: underline; text-underline-offset: 3px; }
+.done { text-align: center; padding: 10px 0 4px; }
+.done .ok { width: 64px; height: 64px; margin: 0 auto 18px; border-radius: 50%; display: grid; place-items: center; background: linear-gradient(135deg, var(--accent), var(--accent-2)); color: var(--accent-ink); animation: pop .5s cubic-bezier(.2,.9,.3,1.4); }
+@keyframes pop { from { transform: scale(0.4); opacity: 0; } to { transform: none; opacity: 1; } }
+.done h3 { font-size: 22px; margin-bottom: 8px; }
+.done p { color: var(--muted); font-size: 14.5px; max-width: 36ch; margin: 0 auto 20px; }
+.hp { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
+
+/* ticker */
+.ticker { border-block: 1px solid var(--line); background: rgba(11,15,25,0.6); overflow: hidden; -webkit-mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent); mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent); }
+.ticker-track { display: flex; gap: 0; width: max-content; animation: scroll 46s linear infinite; }
+.ticker:hover .ticker-track { animation-play-state: paused; }
+@keyframes scroll { to { transform: translateX(-50%); } }
+.tk { display: flex; align-items: center; gap: 12px; padding: 14px 28px; font-family: var(--font-mono); font-size: 12.5px; letter-spacing: 0.02em; white-space: nowrap; color: var(--muted); border-right: 1px solid var(--line); }
+.tk b { color: var(--fg); font-weight: 500; }
+.tk .v { color: var(--accent-2); }
+
+/* stats */
+.stats { padding-block: clamp(40px, 6vw, 72px); }
+.stats .wrap { display: grid; gap: 14px; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+@media (min-width: 860px) { .stats .wrap { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+.stat { border: 1px solid var(--line); background: rgba(11,15,25,0.55); border-radius: 14px; padding: 22px 20px; min-width: 0; position: relative; overflow: hidden; }
+.stat::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 1px; background: linear-gradient(90deg, transparent, rgba(63,224,255,0.7), transparent); }
+.stat .num { font-size: clamp(28px, 3.2vw, 40px); line-height: 1; }
+.stat .lab { color: var(--muted); font-size: 13px; margin-top: 10px; line-height: 1.4; }
+
+/* sections */
+.section { padding-block: clamp(56px, 8vw, 104px); }
+.section-head { max-width: 760px; margin-bottom: clamp(28px, 4vw, 48px); }
+.section-head h2 { font-size: clamp(28px, 4vw, 46px); line-height: 1.08; margin-top: 14px; }
+.section-head p { color: var(--muted); font-size: 16.5px; margin-top: 14px; max-width: 58ch; }
+
+/* cases */
+.cases { display: grid; gap: 22px; grid-template-columns: minmax(0, 1fr); }
+@media (min-width: 900px) { .cases { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px; } }
+.case { border: 1px solid var(--line); background: rgba(11,15,25,0.7); border-radius: var(--radius); overflow: hidden; display: flex; flex-direction: column; min-width: 0; transition: border-color .3s, transform .3s; }
+.case:hover { border-color: var(--line-strong); transform: translateY(-3px); }
+.shot { position: relative; display: block; border-bottom: 1px solid var(--line); background: var(--bg-3); }
+.shot img { width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; object-position: top left; opacity: .95; transition: opacity .3s, transform .6s; }
+.case:hover .shot img { opacity: 1; transform: scale(1.02); }
+.shot .corner { position: absolute; width: 16px; height: 16px; border-color: var(--accent); border-style: solid; opacity: .85; }
+.shot .c1 { top: 10px; left: 10px; border-width: 1.5px 0 0 1.5px; } .shot .c2 { top: 10px; right: 10px; border-width: 1.5px 1.5px 0 0; }
+.shot .c3 { bottom: 10px; left: 10px; border-width: 0 0 1.5px 1.5px; } .shot .c4 { bottom: 10px; right: 10px; border-width: 0 1.5px 1.5px 0; }
+.shot .src { position: absolute; left: 12px; bottom: 12px; font-family: var(--font-mono); font-size: 10.5px; letter-spacing: 0.08em; text-transform: uppercase; background: rgba(6,8,14,0.82); color: var(--fg); padding: 6px 9px; border-radius: 6px; border: 1px solid var(--line-strong); }
+.case-body { padding: clamp(18px, 2.6vw, 26px); display: grid; gap: 16px; }
+.case-body h3 { font-size: clamp(20px, 2vw, 24px); line-height: 1.2; }
+.kv { display: grid; gap: 12px; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.kv div { border-left: 2px solid var(--accent); padding-left: 10px; min-width: 0; }
+.kv .num { font-size: clamp(20px, 2vw, 26px); line-height: 1; }
+.kv .lab { color: var(--muted); font-size: 12px; margin-top: 5px; }
+.story { display: grid; gap: 10px; font-size: 14.5px; color: var(--muted); }
+.story p b { color: var(--fg); font-weight: 600; font-family: var(--font-mono); font-size: 11px; letter-spacing: .08em; text-transform: uppercase; margin-right: 8px; }
+
+/* process */
+.flow { display: grid; gap: 14px; grid-template-columns: minmax(0, 1fr); }
+@media (min-width: 760px) { .flow { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.node { border: 1px solid var(--line); border-radius: 14px; padding: 22px; background: rgba(11,15,25,0.55); min-width: 0; position: relative; }
+.node .n { font-family: var(--font-mono); font-size: 12px; color: var(--accent); letter-spacing: 0.08em; }
+.node h3 { font-size: 18px; margin: 10px 0 8px; }
+.node p { color: var(--muted); font-size: 14.5px; }
+.cta-row { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin-top: 30px; }
+.cta-row .hint { color: var(--muted); font-size: 13.5px; }
+
+/* quote */
+.quote { border: 1px solid var(--line); border-radius: var(--radius); padding: clamp(22px, 3vw, 34px); background: linear-gradient(180deg, rgba(16,22,42,0.8), rgba(11,15,25,0.8)); display: grid; gap: 18px; max-width: 820px; }
+.quote p { font-family: var(--font-display); font-weight: 500; font-size: clamp(18px, 2.1vw, 24px); line-height: 1.35; letter-spacing: -0.015em; }
+.quote footer { color: var(--muted); font-size: 14px; }
+.quote footer b { color: var(--fg); font-weight: 600; }
+
+/* final */
+.final { text-align: center; padding-block: clamp(64px, 9vw, 120px); }
+.final h2 { font-size: clamp(30px, 4.6vw, 54px); line-height: 1.06; max-width: 18ch; margin-inline: auto; }
+.final p { color: var(--muted); font-size: 17px; margin: 18px auto 30px; max-width: 46ch; }
+.final .btn { font-size: 16px; padding: 18px 30px; }
+
+.footer { border-top: 1px solid var(--line); padding-block: 26px calc(40px + 64px); color: var(--muted); font-size: 13.5px; }
+@media (min-width: 960px) { .footer { padding-bottom: 40px; } }
+.footer .wrap { display: flex; flex-wrap: wrap; gap: 10px 24px; justify-content: space-between; align-items: center; }
+.footer nav { display: flex; flex-wrap: wrap; gap: 18px; }
+.footer a:hover { color: var(--fg); }
+
+/* mobile sticky bar */
+.sticky { position: fixed; left: 0; right: 0; bottom: 0; z-index: 25; padding: 10px max(16px, env(safe-area-inset-right, 0px)) calc(10px + env(safe-area-inset-bottom, 0px)) max(16px, env(safe-area-inset-left, 0px)); background: rgba(6,8,14,0.85); -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px); border-top: 1px solid var(--line); transition: transform .35s; }
+.sticky .btn { width: 100%; }
+.sticky.hide { transform: translateY(110%); }
+@media (min-width: 960px) { .sticky { display: none; } }
+
+/* niche pages */
+.header .wrap > .btn { flex: none; }
+.pains { display: grid; gap: 14px; grid-template-columns: minmax(0, 1fr); }
+@media (min-width: 760px) { .pains { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.pain { border: 1px solid var(--line); border-radius: 14px; padding: 22px; background: rgba(11,15,25,0.55); min-width: 0; }
+.pain .x { width: 30px; height: 30px; border-radius: 8px; display: grid; place-items: center; background: rgba(255,122,122,0.12); color: var(--danger); margin-bottom: 14px; }
+.pain h3 { font-size: 18px; margin-bottom: 8px; }
+.pain p { color: var(--muted); font-size: 14.5px; }
+.plans { display: grid; gap: 18px; grid-template-columns: minmax(0, 1fr); max-width: 900px; }
+@media (min-width: 760px) { .plans { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.plan { border: 1px solid var(--line-strong); border-radius: var(--radius); padding: clamp(22px, 3vw, 30px); background: rgba(11,15,25,0.75); display: flex; flex-direction: column; gap: 16px; min-width: 0; }
+.plan.top { border-color: var(--accent); background: linear-gradient(180deg, rgba(63,224,255,0.08), rgba(11,15,25,0.85)); }
+.plan .price { display: flex; align-items: baseline; gap: 6px; }
+.plan .price .num { font-size: clamp(40px, 5vw, 52px); line-height: 1; }
+.plan .price span:last-child { color: var(--muted); font-size: 15px; }
+.plan h3 { font-size: 20px; }
+.plan .sub { color: var(--muted); font-size: 14px; margin-top: -8px; }
+.plan ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.plan li { display: flex; gap: 10px; font-size: 14.5px; }
+.plan li svg { flex: none; width: 18px; height: 18px; margin-top: 2px; color: var(--accent-2); }
+.plan .btn { margin-top: auto; }
+.plan .badge { align-self: flex-start; font-family: var(--font-mono); font-size: 10.5px; letter-spacing: .08em; text-transform: uppercase; color: var(--accent-ink); background: linear-gradient(92deg, var(--accent), var(--accent-2)); padding: 5px 9px; border-radius: 6px; }
+.note { color: var(--muted); font-size: 13.5px; margin-top: 18px; max-width: 70ch; }
+.faq { display: grid; gap: 10px; max-width: 820px; }
+.faq details { border: 1px solid var(--line); border-radius: 12px; background: rgba(11,15,25,0.55); padding: 16px 18px; }
+.faq summary { cursor: pointer; font-weight: 600; list-style: none; display: flex; justify-content: space-between; gap: 12px; }
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: "+"; color: var(--accent); font-family: var(--font-mono); }
+.faq details[open] summary::after { content: "\2212"; }
+.faq details p { color: var(--muted); font-size: 14.5px; margin-top: 10px; }
+</style>
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '2025216491254286');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=2025216491254286&ev=PageView&noscript=1"/></noscript>
+<!-- End Meta Pixel Code -->
+</head>
+<body>
+<script>document.documentElement.classList.add("js")</script>
+
+<canvas id="bg" aria-hidden="true"></canvas>
+<div class="glow a" aria-hidden="true"></div>
+<div class="glow b" aria-hidden="true"></div>
+
+<header class="header">
+  <div class="wrap">
+    <a class="logo" href="#top"><span class="dot"></span>Arthur Rückert</a>
+    <a class="btn sm" href="#form">Get my free plan</a>
+  </div>
+</header>
+
+<main id="top">
+
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="pill"><span class="live"></span><span>HVAC · Installs &amp; maintenance · USA</span></span>
+      <h1>More system replacements booked. <span class="grad">Not just repair calls.</span></h1>
+      <p class="lede">I run Facebook and Instagram ads that reach homeowners near you with old systems, high energy bills and comfort problems. <strong>They request a quote and it lands on your phone right away.</strong> Flat $747 a month to manage it.</p>
+      <ul class="checks"><li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10" cy="10" r="8.5" opacity=".35"/><path d="M6 10.5l2.6 2.6L14 7.5"/></svg><span>Quote requests that are yours only, never resold</span></li><li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10" cy="10" r="8.5" opacity=".35"/><path d="M6 10.5l2.6 2.6L14 7.5"/></svg><span>Ads that fill the shoulder seasons, not just heat waves</span></li><li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10" cy="10" r="8.5" opacity=".35"/><path d="M6 10.5l2.6 2.6L14 7.5"/></svg><span>Flat monthly fee. You see what every quote cost</span></li></ul>
+      <div class="hero-cta">
+        <a class="btn" href="#form"><span>Get my free plan</span><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
+        <span class="hint">60 seconds · reply within 24h</span>
+      </div>
+      <div class="social">
+        <img class="face" src="../assets/arthur.jpg" alt="Arthur Rückert" width="88" height="88">
+        <span><b>Arthur Rückert</b> · Meta Ads media buyer · 4+ years, 60+ brands</span>
+      </div>
+    </div>
+
+    <div class="card" id="form">
+      <div class="card-inner">
+        <form id="leadForm" method="POST" novalidate>
+          <div class="card-head">
+            <div>
+              <h2>Get your free ad plan</h2>
+              <p>60 seconds. I look at your area and your competitors and send you a plan within 24 hours.</p>
+            </div>
+          </div>
+
+          <div class="steps" aria-hidden="true">
+            <span class="bar on" data-bar="1"></span><span class="bar" data-bar="2"></span><span class="bar" data-bar="3"></span>
+            <span class="lbl"><span id="stepNow">1</span>/3</span>
+          </div>
+
+          <input class="hp" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <input type="hidden" name="_subject" id="fsSubject" value="New lead · hvac">
+          <input type="hidden" name="_template" value="table">
+          <input type="hidden" name="_captcha" value="false">
+          <input type="hidden" name="_replyto" id="fsReplyTo" value="">
+          <input type="hidden" name="_next" id="fsNext" value="">
+          <input type="hidden" name="niche" value="hvac">
+
+          <div class="step active" data-step="1">
+            <div class="field">
+              <label for="business">Business name and city</label>
+              <input class="input" id="business" name="business" type="text" autocomplete="organization" placeholder="Cool Air Pros, Phoenix AZ">
+            </div>
+            <div class="field">
+              <span class="q">What jobs do you want more of?</span>
+              <div class="chips" data-group="service" role="group"><button type="button" class="chip" data-v="AC replacement">AC replacement</button><button type="button" class="chip" data-v="Furnace replacement">Furnace replacement</button><button type="button" class="chip" data-v="Heat pumps">Heat pumps</button><button type="button" class="chip" data-v="Maintenance plans">Maintenance plans</button><button type="button" class="chip" data-v="Repairs">Repairs</button></div><input type="hidden" name="service" id="service">
+            </div>
+            <p class="err" id="err1"></p>
+            <div class="actions">
+              <span></span>
+              <button type="button" class="btn" data-next="2"><span>Continue</span><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></button>
+            </div>
+          </div>
+
+          <div class="step" data-step="2">
+            <div class="field">
+              <span class="q">What you spend on marketing per month (agency + ads)</span>
+              <div class="chips" data-group="spend" role="group"><button type="button" class="chip" data-v="Nothing yet">Nothing yet</button><button type="button" class="chip" data-v="Under $1K">Under $1K</button><button type="button" class="chip" data-v="$1K to $3K">$1K to $3K</button><button type="button" class="chip" data-v="$3K to $7K">$3K to $7K</button><button type="button" class="chip" data-v="$7K+">$7K+</button></div><input type="hidden" name="spend" id="spend">
+            </div>
+            <div class="field">
+              <span class="q">What bugs you most about marketing right now?</span>
+              <div class="chips" data-group="pain" role="group"><button type="button" class="chip" data-v="Paying too much for too few jobs">Paying too much for too few jobs</button><button type="button" class="chip" data-v="Shared leads everyone calls">Shared leads everyone calls</button><button type="button" class="chip" data-v="Slow spring and fall">Slow spring and fall</button><button type="button" class="chip" data-v="Agency with a long contract">Agency with a long contract</button><button type="button" class="chip" data-v="Never ran ads before">Never ran ads before</button></div><input type="hidden" name="pain" id="pain">
+            </div>
+            <p class="err" id="err2"></p>
+            <div class="actions">
+              <button type="button" class="back" data-back="1">← Back</button>
+              <button type="button" class="btn" data-next="3"><span>Continue</span><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></button>
+            </div>
+          </div>
+
+          <div class="step" data-step="3">
+            <div class="field">
+              <label for="name">Your name</label>
+              <input class="input" id="name" name="name" type="text" autocomplete="name" placeholder="Name">
+            </div>
+            <div class="field">
+              <label for="phone">Mobile phone</label>
+              <input class="input" id="phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="(312) 000 0000">
+            </div>
+            <div class="field">
+              <label for="email">Email</label>
+              <input class="input" id="email" name="email" type="email" autocomplete="email" inputmode="email" placeholder="you@yourcompany.com">
+            </div>
+            <p class="err" id="err3"></p>
+            <div class="actions">
+              <button type="button" class="back" data-back="2">← Back</button>
+              <button type="submit" class="btn" id="submitBtn"><span>Send my request</span><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></button>
+            </div>
+          </div>
+
+          <div class="step done" data-step="done">
+            <div class="ok"><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
+            <h3>Request received.</h3>
+            <p>I will put your plan together and reply within 24 hours. Want to talk sooner? Pick a time now.</p>
+            <a class="btn" href="https://calendly.com/ruckert_/strategic-session?hide_gdpr_banner=1" target="_blank" rel="noopener"><span>Book a call on Calendly</span><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
+          </div>
+
+          <p class="fine">Your info is used only to reply to you. Prefer to talk first? <a href="https://calendly.com/ruckert_/strategic-session" target="_blank" rel="noopener">Book a 30 minute call</a>.</p>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="pain">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="mono">The problem</span>
+      <h2>You keep homes comfortable. <span class="grad">Marketing keeps you guessing.</span></h2>
+    </div>
+    <div class="pains"><div class="pain reveal" data-delay="0"><div class="x"><svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M4 4l8 8M12 4l-8 8"/></svg></div><h3>Shared leads</h3><p>Lead sites sell the same homeowner to several companies. You race to call first and still compete on price.</p></div><div class="pain reveal" data-delay="1"><div class="x"><svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M4 4l8 8M12 4l-8 8"/></svg></div><h3>Big retainers</h3><p>Agencies bill thousands a month and lock you in, even in the months your techs sit idle.</p></div><div class="pain reveal" data-delay="2"><div class="x"><svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M4 4l8 8M12 4l-8 8"/></svg></div><h3>Seasonal swings</h3><p>Summer and winter are packed. Spring and fall go quiet. Ads can sell tune ups and plans in the gap.</p></div></div>
+  </div>
+</section>
+
+<section class="section" id="how">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="mono">What the ads go after</span>
+      <h2>Ads aimed at the people <span class="grad">ready to hire you.</span></h2>
+      <p>They see your ad on Facebook or Instagram, tap it and fill a short form without leaving the app. You get their name and phone right away.</p>
+    </div>
+    <div class="flow"><div class="node reveal" data-delay="0"><div class="n">01</div><h3>Old systems</h3><p>Homeowners whose AC or furnace is 12+ years old and starting to cost them on every bill.</p></div><div class="node reveal" data-delay="1"><div class="n">02</div><h3>Maintenance plans</h3><p>Tune up offers in the shoulder seasons that turn into recurring revenue.</p></div><div class="node reveal" data-delay="2"><div class="n">03</div><h3>Heat pumps</h3><p>Owners asking about switching to a heat pump and the incentives that come with it.</p></div></div>
+  </div>
+</section>
+
+<section class="stats">
+  <div class="wrap">
+    <div class="stat reveal"><div class="num" data-count="5.5" data-prefix="$" data-suffix="M" data-dec="1">$5.5M</div><div class="lab">Meta spend managed in 2026 on one multi-location account</div></div>
+    <div class="stat reveal" data-delay="1"><div class="num" data-count="114381" data-sep="1">114,381</div><div class="lab">purchases on that account at a $48.33 cost each</div></div>
+    <div class="stat reveal" data-delay="2"><div class="num" data-count="60" data-suffix="+">60+</div><div class="lab">brands run across the USA, Europe and Australia</div></div>
+    <div class="stat reveal" data-delay="3"><div class="num" data-count="4" data-suffix="+">4+</div><div class="lab">years buying Meta ads full time</div></div>
+  </div>
+</section>
+
+<section class="section" id="pricing">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="mono">Pricing</span>
+      <h2>Two plans. <span class="grad">No mystery fees.</span></h2>
+      <p>A flat monthly fee for the work. Your ad budget goes straight to Meta, on your card, and you decide how much.</p>
+    </div>
+    <div class="plans">
+      <div class="plan reveal">
+        <h3>Meta Only</h3>
+        <p class="sub">I run your Meta ads. You handle the rest.</p>
+        <div class="price"><span class="num">$747</span><span>/ month</span></div>
+        <ul><li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10" cy="10" r="8.5" opacity=".35"/><path d="M6 10.5l2.6 2.6L14 7.5"/></svg><span>Meta ads on Facebook and Instagram, set up and managed</span></li><li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10" cy="10" r="8.5" opacity=".35"/><path d="M6 10.5l2.6 2.6L14 7.5"/></svg><span>Instant form lead ads aimed at your service area</span></li><li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10" cy="10" r="8.5" opacity=".35"/><path d="M6 10.5l2.6 2.6L14 7.5"/></svg><span>Leads sent to your phone and email as they come in</span></li><li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10" cy="10" r="8.5" opacity=".35"/><path d="M6 10.5l2.6 2.6L14 7.5"/></svg><span>Weekly report: spend, leads and cost per lead</span></li></ul>
+        <a class="btn ghost" href="#form"><span>Start with Meta Only</span><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
+      </div>
+      <div class="plan top reveal" data-delay="1">
+        <span class="badge">Complete</span>
+        <h3>Complete</h3>
+        <p class="sub">Ads, creatives and follow up, done for you.</p>
+        <div class="price"><span class="num">$1,500</span><span>/ month</span></div>
+        <ul><li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10" cy="10" r="8.5" opacity=".35"/><path d="M6 10.5l2.6 2.6L14 7.5"/></svg><span>Everything in Meta Only</span></li><li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10" cy="10" r="8.5" opacity=".35"/><path d="M6 10.5l2.6 2.6L14 7.5"/></svg><span>New ad creatives made for you every month</span></li><li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10" cy="10" r="8.5" opacity=".35"/><path d="M6 10.5l2.6 2.6L14 7.5"/></svg><span>Lead follow up: instant text reply to every new lead</span></li><li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10" cy="10" r="8.5" opacity=".35"/><path d="M6 10.5l2.6 2.6L14 7.5"/></svg><span>Monthly strategy call</span></li></ul>
+        <a class="btn" href="#form"><span>Get the Complete plan</span><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
+      </div>
+    </div>
+    <p class="note reveal">Ad spend is not included in either plan. It is billed by Meta directly to you.</p>
+  </div>
+</section>
+
+<section class="section" id="faq">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="mono">Questions</span>
+      <h2>Straight answers.</h2>
+    </div>
+    <div class="faq reveal"><details><summary>Is the ad budget included in the price?</summary><p>No. The $747 or $1,500 a month is for the work. Your ad budget is paid by you straight to Meta on your own card, and you decide how much. Nothing is marked up.</p></details><details><summary>Are the leads shared with other companies?</summary><p>No. They come from ads that run under your business name, so every person who fills the form asked to hear from you and only you.</p></details><details><summary>How do the leads reach me?</summary><p>People fill a short form right inside Facebook or Instagram without leaving the app. Their name and phone are sent to you as soon as they submit, so you can call while they are still interested.</p></details><details><summary>What do you need from me to start?</summary><p>Access to your Facebook page and ad account, a few real photos of your work and the area you serve. I write the ads and set everything up.</p></details><details><summary>Who runs my account?</summary><p>I do, personally. I am a Meta media buyer with 4+ years and 60+ brands across the USA, Europe and Australia, including about $500K a month on a single multi-location account.</p></details></div>
+  </div>
+</section>
+
+<section class="final">
+  <div class="wrap reveal">
+    <span class="mono">Free ad plan</span>
+    <h2 style="margin-top:14px">Homeowners near you are sweating the next bill <span class="grad">right now.</span></h2>
+    <p>Three short steps. I reply within 24 hours with a plan for your area.</p>
+    <a class="btn" href="#form"><span>Get my free plan</span><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <span>Arthur Rückert · Meta Ads for HVAC companies</span>
+    <nav>
+      <a href="mailto:pe.ruckert@gmail.com">pe.ruckert@gmail.com</a>
+      <a href="https://instagram.com/arthuruckert" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://www.linkedin.com/in/ruckert/" target="_blank" rel="noopener">LinkedIn</a>
+    </nav>
+  </div>
+</footer>
+
+<div class="sticky" id="sticky">
+  <a class="btn" href="#form"><span>Get my free ad plan</span><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
+</div>
+
+<script>
+(function () {
+  'use strict';
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var NICHE = 'hvac';
+
+  var canvas = document.getElementById('bg');
+  if (canvas && !reduce && canvas.getContext) {
+    var ctx = canvas.getContext('2d'), W, H, pts = [], mouse = { x: -9999, y: -9999 }, raf, DPR = Math.min(window.devicePixelRatio || 1, 2);
+    function resize() {
+      W = canvas.clientWidth; H = canvas.clientHeight;
+      canvas.width = W * DPR; canvas.height = H * DPR; ctx.setTransform(DPR, 0, 0, DPR, 0, 0);
+      var n = Math.max(34, Math.min(90, Math.round(W * H / 22000)));
+      pts = [];
+      for (var i = 0; i < n; i++) pts.push({ x: Math.random() * W, y: Math.random() * H, vx: (Math.random() - .5) * .25, vy: (Math.random() - .5) * .25, r: 1 + Math.random() * 1.4 });
+    }
+    function tick() {
+      ctx.clearRect(0, 0, W, H);
+      var i, j, p, q, d, link = Math.min(150, W / 7);
+      for (i = 0; i < pts.length; i++) {
+        p = pts[i]; p.x += p.vx; p.y += p.vy;
+        var dx = mouse.x - p.x, dy = mouse.y - p.y, dm = Math.sqrt(dx * dx + dy * dy);
+        if (dm < 160) { p.x -= dx / dm * .6; p.y -= dy / dm * .6; }
+        if (p.x < -10) p.x = W + 10; if (p.x > W + 10) p.x = -10; if (p.y < -10) p.y = H + 10; if (p.y > H + 10) p.y = -10;
+      }
+      for (i = 0; i < pts.length; i++) {
+        p = pts[i];
+        for (j = i + 1; j < pts.length; j++) {
+          q = pts[j]; d = Math.hypot(p.x - q.x, p.y - q.y);
+          if (d < link) { ctx.strokeStyle = 'rgba(63,224,255,' + (0.16 * (1 - d / link)) + ')'; ctx.lineWidth = 1; ctx.beginPath(); ctx.moveTo(p.x, p.y); ctx.lineTo(q.x, q.y); ctx.stroke(); }
+        }
+        ctx.fillStyle = 'rgba(123,255,201,0.55)'; ctx.beginPath(); ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2); ctx.fill();
+      }
+      raf = requestAnimationFrame(tick);
+    }
+    resize(); tick();
+    window.addEventListener('resize', resize);
+    window.addEventListener('pointermove', function (e) { mouse.x = e.clientX; mouse.y = e.clientY; }, { passive: true });
+    document.addEventListener('visibilitychange', function () { if (document.hidden) cancelAnimationFrame(raf); else tick(); });
+  }
+
+  var revealEls = document.querySelectorAll('.reveal');
+  function countUp(el) {
+    if (el.dataset.done || reduce) return; el.dataset.done = '1';
+    var end = parseFloat(el.dataset.count), dec = parseInt(el.dataset.dec || '0', 10), pre = el.dataset.prefix || '', suf = el.dataset.suffix || '', sep = el.dataset.sep === '1';
+    var t0 = performance.now(), dur = 1400;
+    function fmt(v) { var s = v.toFixed(dec); if (sep) s = s.replace(/\B(?=(\d{3})+(?!\d))/g, ','); return pre + s + suf; }
+    (function frame(t) {
+      var k = Math.min(1, (t - t0) / dur); k = 1 - Math.pow(1 - k, 3);
+      el.textContent = fmt(end * k);
+      if (k < 1) requestAnimationFrame(frame); else el.textContent = fmt(end);
+    })(t0);
+  }
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (en.isIntersecting) { en.target.classList.add('in'); en.target.querySelectorAll('[data-count]').forEach(countUp); io.unobserve(en.target); }
+      });
+    }, { rootMargin: '0px 0px -8% 0px', threshold: 0.12 });
+    revealEls.forEach(function (el) { io.observe(el); });
+    setTimeout(function () { revealEls.forEach(function (el) { el.classList.add('in'); }); }, 2500);
+  } else {
+    revealEls.forEach(function (el) { el.classList.add('in'); });
+  }
+
+  var sticky = document.getElementById('sticky'), formCard = document.getElementById('form');
+  if (sticky && formCard && 'IntersectionObserver' in window) {
+    new IntersectionObserver(function (en) { sticky.classList.toggle('hide', en[0].isIntersecting); }, { threshold: 0.2 }).observe(formCard);
+  }
+
+  var ENDPOINT_AJAX = 'https://formsubmit.co/ajax/pe.ruckert@gmail.com';
+  var ENDPOINT_FORM = 'https://formsubmit.co/pe.ruckert@gmail.com';
+  var form = document.getElementById('leadForm');
+  var steps = form.querySelectorAll('.step');
+  var current = 1;
+  function show(n) {
+    steps.forEach(function (s) { s.classList.toggle('active', s.dataset.step === String(n)); });
+    form.querySelectorAll('.bar').forEach(function (b) { b.classList.toggle('on', parseInt(b.dataset.bar, 10) <= (n === 'done' ? 3 : n)); });
+    var now = document.getElementById('stepNow'); if (now && n !== 'done') now.textContent = n;
+    if (n === 'done') form.querySelector('.steps').style.display = 'none';
+    current = n;
+    var first = form.querySelector('.step.active .input'); if (first && window.innerWidth >= 960) first.focus({ preventScroll: true });
+  }
+  form.querySelectorAll('.chips').forEach(function (group) {
+    var hidden = document.getElementById(group.dataset.group);
+    group.addEventListener('click', function (e) {
+      var c = e.target.closest('.chip'); if (!c) return;
+      group.querySelectorAll('.chip').forEach(function (x) { x.setAttribute('aria-pressed', 'false'); });
+      c.setAttribute('aria-pressed', 'true'); hidden.value = c.dataset.v;
+      var err = group.closest('.step').querySelector('.err'); if (err) err.textContent = '';
+    });
+  });
+  var MSG = { business: 'Add your business name and city.', service: 'Pick the jobs you want more of.', spend: 'Pick what you spend on marketing.', pain: 'Pick what bugs you most.', name: 'Add your name.', phone: 'Add a mobile number so I can reach you.', email: 'Add a valid email.', fail: 'The form could not be sent. Email me at pe.ruckert@gmail.com or book directly on Calendly.', preview: 'Could not save from this preview. Email me at pe.ruckert@gmail.com or book directly on Calendly.', sending: 'Sending…' };
+  function val(id) { return form.querySelector('#' + id).value.trim(); }
+  function mark(id, bad) { form.querySelector('#' + id).setAttribute('aria-invalid', bad ? 'true' : 'false'); }
+  function validate(n) {
+    var err = document.getElementById('err' + n), msg = '';
+    if (n === 1) { if (!val('business')) { msg = MSG.business; mark('business', true); } else { mark('business', false); if (!val('service')) msg = MSG.service; } }
+    if (n === 2) { if (!val('spend')) msg = MSG.spend; else if (!val('pain')) msg = MSG.pain; }
+    if (n === 3) {
+      if (!val('name')) { msg = MSG.name; mark('name', true); } else mark('name', false);
+      var ph = val('phone').replace(/\D/g, '');
+      if (!msg && ph.length < 10) { msg = MSG.phone; mark('phone', true); } else if (!msg) mark('phone', false);
+      if (!msg && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val('email'))) { msg = MSG.email; mark('email', true); } else if (!msg) mark('email', false);
+    }
+    err.textContent = msg; return !msg;
+  }
+  form.addEventListener('click', function (e) {
+    var next = e.target.closest('[data-next]'), back = e.target.closest('[data-back]');
+    if (next && validate(current)) show(parseInt(next.dataset.next, 10));
+    if (back) show(parseInt(back.dataset.back, 10));
+  });
+  form.addEventListener('keydown', function (e) {
+    if (e.key === 'Enter' && e.target.classList.contains('input') && current !== 3) { e.preventDefault(); if (validate(current)) show(current + 1); }
+  });
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    if (!validate(3)) return;
+    var sb = document.getElementById('submitBtn'), label = sb.querySelector('span'), orig = label.textContent;
+    sb.disabled = true; label.textContent = MSG.sending;
+    var subject = 'New lead · ' + NICHE + ' · ' + val('business');
+    document.getElementById('fsSubject').value = subject;
+    document.getElementById('fsReplyTo').value = val('email');
+    document.getElementById('fsNext').value = location.origin + location.pathname + location.search + '#sent';
+    var payload = {
+      _subject: subject, _template: 'table', _replyto: val('email'),
+      _honey: form.querySelector('[name="_honey"]').value,
+      niche: NICHE, business: val('business'), service: val('service'), monthly_marketing_spend: val('spend'), biggest_pain: val('pain'),
+      name: val('name'), phone: val('phone'), email: val('email'), page: location.href
+    };
+    if (window.claude && typeof window.claude.use === 'function') {
+      window.claude.use('db').then(function (db) {
+        if (!db) throw new Error('no_db');
+        var row = {}; Object.keys(payload).forEach(function (k) { if (k.charAt(0) !== '_') row[k] = payload[k]; });
+        row.createdAt = new Date().toISOString();
+        return db.collection('leads').add(row);
+      }).then(function () { done(); })
+        .catch(function () { document.getElementById('err3').textContent = MSG.preview; sb.disabled = false; label.textContent = orig; });
+      return;
+    }
+    var ctrl = ('AbortController' in window) ? new AbortController() : null;
+    var timer = ctrl ? setTimeout(function () { ctrl.abort(); }, 8000) : null;
+    fetch(ENDPOINT_AJAX, {
+      method: 'POST', headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' }, body: JSON.stringify(payload), signal: ctrl ? ctrl.signal : undefined
+    }).then(function (r) { if (!r.ok) throw new Error('http ' + r.status); return r.json(); })
+      .then(function (data) { if (data && data.success === false) throw new Error('rejected'); clearTimeout(timer); done(); })
+      .catch(function () {
+        clearTimeout(timer);
+        if (location.protocol === 'file:') { document.getElementById('err3').textContent = MSG.fail; sb.disabled = false; label.textContent = orig; return; }
+        form.setAttribute('action', ENDPOINT_FORM);
+        form.submit();
+      });
+  });
+  function done() {
+    show('done');
+    if (window.fbq) { try { fbq('track', 'Lead', { content_name: NICHE }); } catch (err) {} }
+    try { if (history.replaceState) history.replaceState(null, '', location.pathname + location.search); } catch (err) {}
+  }
+  if (location.hash === '#sent') { done(); try { document.getElementById('form').scrollIntoView({ block: 'center' }); } catch (err) {} }
+})();
+</script>
+</body>
+</html>
