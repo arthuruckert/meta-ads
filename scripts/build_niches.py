@@ -71,7 +71,7 @@ def faq(n):
         ("What do you need from me to start?",
          "Access to your Facebook page and ad account, a few real photos of your work and the area you serve. I write the ads and set everything up."),
         ("Who runs my account?",
-         "I do, personally. I am a Meta media buyer with 4+ years and 60+ brands across the USA, Europe and Australia, including about $500K a month on a single multi-location account."),
+         "I do, personally. I am a Meta media buyer with 4+ years and 60+ brands across the USA, Europe and Australia, including a single multi-location account with 770+ ad sets."),
     ]
     if n["slug"] == "sushi-restaurants":
         qa[1] = ("Do I need a delivery app for this?",
@@ -269,7 +269,7 @@ src="https://www.facebook.com/tr?id=2025216491254286&ev=PageView&noscript=1"/></
 
 <section class="stats">
   <div class="wrap">
-    <div class="stat reveal"><div class="num" data-count="5.5" data-prefix="$" data-suffix="M" data-dec="1">$5.5M</div><div class="lab">Meta spend managed in 2026 on one multi-location account</div></div>
+    <div class="stat reveal"><div class="num" data-count="25.2" data-prefix="$" data-suffix="M" data-dec="1">$25.2M</div><div class="lab">revenue from Meta ads in 2026 on one multi-location account</div></div>
     <div class="stat reveal" data-delay="1"><div class="num" data-count="114381" data-sep="1">114,381</div><div class="lab">purchases on that account at a $48.33 cost each</div></div>
     <div class="stat reveal" data-delay="2"><div class="num" data-count="60" data-suffix="+">60+</div><div class="lab">brands run across the USA, Europe and Australia</div></div>
     <div class="stat reveal" data-delay="3"><div class="num" data-count="4" data-suffix="+">4+</div><div class="lab">years buying Meta ads full time</div></div>
